@@ -1,10 +1,5 @@
 # Объявления24
 
-![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4)
-![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
-![Version](https://img.shields.io/badge/version-1.0-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
-
 Десктопная доска объявлений на C# (Windows Forms). Пользователи размещают и ищут объявления, переписываются между собой, отправляют жалобы; модераторы следят за порядком. Данные хранятся в JSON-файлах, база данных не требуется.
 
 Учебный проект по дисциплине «Информатика» (ВГТУ, ФИТКБ, группа бИЦ-252, вариант 8).
