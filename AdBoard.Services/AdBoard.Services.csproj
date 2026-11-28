@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>ServicesSpace</RootNamespace>
+    <AssemblyName>AdBoard.Services</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AdBoard.Models\AdBoard.Models.csproj" />
+    <ProjectReference Include="..\AdBoard.Storage\AdBoard.Storage.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>WindowsFormsApp</RootNamespace>
+    <AssemblyName>AdBoard</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AdBoard.Models\AdBoard.Models.csproj" />
+    <ProjectReference Include="..\AdBoard.Storage\AdBoard.Storage.csproj" />
+    <ProjectReference Include="..\AdBoard.Services\AdBoard.Services.csproj" />
+  </ItemGroup>
+
+</Project>
