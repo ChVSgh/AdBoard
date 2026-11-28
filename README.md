@@ -51,7 +51,7 @@
 1. Скачайте репозиторий или распакуйте архив `AdBoard.zip`.
 
    ```
-   git clone <адрес репозитория>
+   git clone https://github.com/ChVSgh/AdBoard.git
    ```
 
 2. Откройте файл `AdBoard.sln` в Visual Studio.
